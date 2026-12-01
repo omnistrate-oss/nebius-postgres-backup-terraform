@@ -1,5 +1,11 @@
 # nebius-postgres-backup-terraform
 
+This module now lives at
+[omnistrate-oss/nebius-backup-bucket-terraform](https://github.com/omnistrate-oss/nebius-backup-bucket-terraform),
+which holds the same history, so every commit of this repository has the same SHA there. New
+changes go to that repository. This repository stays available so that plans that pin its commits
+keep working.
+
 This Terraform module creates the Nebius Object Storage bucket and the credentials that the
 Omnistrate Postgres (CloudNativePG) service on Nebius uses for backups. The Omnistrate plan runs
 the module once per instance, and the CNPG Barman Cloud plugin archives WAL and base backups to
