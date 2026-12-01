@@ -2,8 +2,8 @@
 
 This module now lives at
 [omnistrate-oss/nebius-backup-bucket-terraform](https://github.com/omnistrate-oss/nebius-backup-bucket-terraform),
-which holds the same history, so every commit of this repository has the same SHA there. New
-changes go to that repository. This repository stays available so that plans that pin its commits
+which holds the same history: every module commit of this repository, up to `b390201`, has the
+same SHA there. New changes go to that repository. This repository stays available so that plans that pin its commits
 keep working.
 
 This Terraform module creates the Nebius Object Storage bucket and the credentials that the
